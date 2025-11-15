@@ -1,0 +1,11 @@
+name: stock-env
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - yfinance
+  - statsmodels
+  - scikit-learn
+  - jupyter
